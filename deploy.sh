@@ -1,1 +1,8 @@
-Today's class is all about Git bash and Git hun
+Ibraheem
+Kafayat
+Hammad
+Folawe
+AJoke
+Khaerah
+
+
